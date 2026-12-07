@@ -1,13 +1,13 @@
 version: '2.1'
 
 services:
-  CiaranHmcts:
+  ciaranhmcts:
     build:
       context: .
       args:
         - http_proxy
         - https_proxy
         - no_proxy
-    image: hmctssbox.azurecr.io/labs/CiaranHmcts
+    image: hmctssbox.azurecr.io/labs/ciaranhmcts
     ports:
       - $SERVER_PORT:$SERVER_PORT

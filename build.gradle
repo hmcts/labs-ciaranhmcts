@@ -127,8 +127,8 @@ project.tasks['sonarqube'].dependsOn test, integration, jacocoTestReport
 
 sonarqube {
   properties {
-    property "sonar.projectName", "HMCTS :: labs-CiaranHmcts"
-    property "sonar.projectKey", "com.github.hmcts:labs-CiaranHmcts"
+    property "sonar.projectName", "HMCTS :: labs-ciaranhmcts"
+    property "sonar.projectKey", "com.github.hmcts:labs-ciaranhmcts"
     property "sonar.exclusions", ["**/config/**", "**/controllers/**"]
   }
 }
@@ -216,12 +216,12 @@ dependencies {
 }
 
 application {
-    mainClass = 'uk.gov.hmcts.labs.CiaranHmcts.Application'
+    mainClass = 'uk.gov.hmcts.labs.ciaranhmcts.Application'
 }
 
 bootJar {
   getArchiveFileName().set(provider {
-    'labs-CiaranHmcts.jar'
+    'labs-ciaranhmcts.jar'
   })
 
   manifest {

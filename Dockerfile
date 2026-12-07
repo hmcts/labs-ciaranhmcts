@@ -6,7 +6,7 @@ ARG PLATFORM=""
 FROM hmctssbox.azurecr.io/base/java${PLATFORM}:25-distroless
 
 COPY lib/applicationinsights.json /opt/app/
-COPY build/libs/labs-CiaranHmcts.jar /opt/app/
+COPY build/libs/labs-ciaranhmcts.jar /opt/app/
 
 EXPOSE 8080
-CMD [ "labs-CiaranHmcts.jar" ]
+CMD [ "labs-ciaranhmcts.jar" ]

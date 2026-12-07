@@ -1,4 +1,4 @@
-package uk.gov.hmcts.labs.CiaranHmcts.controllers;
+package uk.gov.hmcts.labs.ciaranhmcts.controllers;
 
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;

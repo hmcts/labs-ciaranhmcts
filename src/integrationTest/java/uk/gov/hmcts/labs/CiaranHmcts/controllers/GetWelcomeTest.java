@@ -1,4 +1,4 @@
-package uk.gov.hmcts.labs.CiaranHmcts.controllers;
+package uk.gov.hmcts.labs.ciaranhmcts.controllers;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
